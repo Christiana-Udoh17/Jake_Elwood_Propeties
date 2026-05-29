@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css"
+        rel="stylesheet">
+    <link rel="stylesheet" href="contact.css" />
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="contact-header">
+            <div class="navbar-container">
+                <div class="navbar">
+                    <div class="logo">
+                        <img src="./img/logo.svg" alt="A logo">
+                    </div>
+
+                    <ul class="nav-links" id="mobileMenu">
+                        <li class="home"><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <i class="bi bi-list" id="hamburgerClose"></i>
+                <i class="bi bi-x-lg" id="hamburgerOpen"></i>
+
+        </header>
+
+    </div>
+
+    <section class="main-contactpage">
+        <h1 class="contactpage-heading">
+            Contact
+        </h1>
+        <p>Let us know how we can help you need and we’ll drive over to your <br> place in our Bluesmobile the following
+            day to discuss the deal.</p>
+        <div class="contactpage-underline"></div>
+
+        <div class="contactpage-body">
+            <div>
+                <img class="contact-img" src="./img/contact.jpg" alt="contact-image">
+                <div class="contactpage-body-text">
+                    <h2><span class="contact-underline"> Getting</span> in touch with us</h2>
+                    <p>You can either use the form or <strong class="contact-strong">Send us an email</strong>. I'll get
+                        back in touch with you as soon as possible!</p>
+                </div>
+            </div>
+            <form action="" method="post">
+                    <div class="form-input">
+                        <div>
+                        <label for="firstname">First Name</label>
+                        <input type="text" id="firstname">
+                         </div>
+                        <div>
+                        <label for="email"> Email</label>
+                        <input type="email" id="email">
+                        </div>
+                    </div>
+                    <div class="form-message-container">
+                    <div class="form-message">
+                        <label for="Message"> Message</label>
+                        <textarea name="message" id="" rows="7" cols="90"></textarea>
+                      
+                    </div>
+                      <button type="submit" class="btn primary" id="contactBtn"> Send</button>
+                    </div>
+
+                
+
+
+            </form>
+
+        </div>
+    </section>
+
+    <footer class="footer-section">
+
+        <div class="footer-content">
+            <div>
+                <img src="./img/logo.svg" alt="A logo">
+                <p class="third-paragraph">Two brothers from Chicago that are just trying to pay back their debt by
+                    helping
+                    others with their SEO, SEM, and Content Marketing needs.
+                </p>
+                <p class="small">© Jake&Elwood 2019</p>
+            </div>
+            <div class="icons">
+                <i class="bi bi-facebook"></i>
+                <i class="bi bi-twitter"></i>
+                <i class="bi bi-instagram"></i>
+            </div>
+        </div>
+    </footer>
+
+</body>
+<script src="script.js"></script>
+
+</html>
